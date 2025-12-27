@@ -11,6 +11,7 @@
 
 ## system.net
 * Add sockets
+* Add HTTP protocol specification structures.
 
 ## system.transport
 * Add native JSON support.
